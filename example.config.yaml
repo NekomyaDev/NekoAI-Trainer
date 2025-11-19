@@ -1,0 +1,8 @@
+model:
+  name: sdxl
+  resolution: 1024
+train:
+  epochs: 4
+  lr: 5e-5
+dataset:
+  path: data/dataset.jsonl
